@@ -4,3 +4,6 @@ used to visualise layout regions with a border and see how these react to update
 
 ## Part3: 
 Applied the relative positioning to the aside and section to see the blocks.
+
+Had to update the HTML code as we have to move the aside above the section as
+    > The thing being floated needs to be before the thing it is being floated against.
