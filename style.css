@@ -13,6 +13,22 @@ aside{
     margin: 1rem;
 }
 
+section {
+    position: relative;
+    top: 20px;
+    left:20px;
+    background-color: #f9f9f9;
+}
+
+aside{
+    position: relative;
+    
+}
+aside h3{
+    position: relative;
+    left: 10px;
+}
+
 nav ul{
     list-style: none;
     padding: 0;
