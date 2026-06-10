@@ -16,17 +16,25 @@ footer {
   margin: 1rem;
 }
 
+main{
+    overflow:auto;
+}
+
 aside {
   background-color: #72d24f;
   padding: 1rem;
-  float: right;
+  float: left;
   width: 30%;
+  height: 290px;
+  top: 0px
 }
 
 section {
   background-color: #59dfeb;
   padding: 1rem;
-  width: 55%;
+  float: right;
+  width: 65%;
+  height: 145px;
 }
 
 footer {
